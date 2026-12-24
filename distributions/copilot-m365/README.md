@@ -6,4 +6,4 @@
 3. Upload `agent.yml` as the agent manifest
 4. Publish to your org
 
-Full framework: https://github.com/kannanokannan/ContextOps
+Full framework: https://github.com/context-stack-org/ContextOps

@@ -7,9 +7,9 @@ Read this before touching any file in this repo.
 
 ## Canonical Reference
 
-Before introducing any new term: check https://github.com/kannanokannan/context-stack/blob/main/GLOSSARY.md
+Before introducing any new term: check https://github.com/context-stack-org/context-stack/blob/main/GLOSSARY.md
 
-Before making any cross-project decision: check https://github.com/kannanokannan/context-stack/blob/main/DECISIONS.md
+Before making any cross-project decision: check https://github.com/context-stack-org/context-stack/blob/main/DECISIONS.md
 
 Terminology defined in GLOSSARY.md overrides any local usage in this repo.
 
@@ -19,7 +19,7 @@ Terminology defined in GLOSSARY.md overrides any local usage in this repo.
 
 **ContextOps** is a vendor-neutral, open-source enterprise AI context governance framework.
 Tagline: ITIL for AI context. License: Apache 2.0.
-Repo: https://github.com/kannanokannan/ContextOps
+Repo: https://github.com/context-stack-org/ContextOps
 
 ---
 
@@ -33,7 +33,7 @@ Repo: https://github.com/kannanokannan/ContextOps
 
 ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it.
 
-The composition is defined once, in COMPOSITION.md: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+The composition is defined once, in COMPOSITION.md: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
 
 ContextOps is one of the two specifications. It governs organizational context. Do not conflate these scopes.
 

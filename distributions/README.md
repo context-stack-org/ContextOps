@@ -21,5 +21,5 @@ Ready-to-use ContextOps packs for every major AI coding assistant and LLM platfo
 
 Each distribution is a thin wrapper around the same ContextOps core. One source, adapted for each environment's instruction format.
 
-Full framework: https://github.com/kannanokannan/ContextOps
-Canonical terminology and decisions: https://github.com/kannanokannan/context-stack
+Full framework: https://github.com/context-stack-org/ContextOps
+Canonical terminology and decisions: https://github.com/context-stack-org/context-stack

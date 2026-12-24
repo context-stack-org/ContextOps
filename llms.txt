@@ -6,26 +6,26 @@ ContextOps is the organizational context governance layer in the context-stack.
 
 ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it.
 
-The composition is defined once, in COMPOSITION.md: https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md
+The composition is defined once, in COMPOSITION.md: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
 
 License: Apache 2.0. Status: v0.1 active.
 
 ## Core
 
-- [FRAMEWORK.md](https://github.com/kannanokannan/ContextOps/blob/main/FRAMEWORK.md): Core framework specification, CIO-readable
-- [README.md](https://github.com/kannanokannan/ContextOps/blob/main/README.md): Project overview
-- [DOCUMENT_MAP.md](https://github.com/kannanokannan/ContextOps/blob/main/DOCUMENT_MAP.md): Navigation across all artifacts
-- [framework.yaml](https://github.com/kannanokannan/ContextOps/blob/main/framework.yaml): Machine-readable manifest
-- [agent-authority.md](https://github.com/kannanokannan/ContextOps/blob/main/agent-authority.md): Agent-authority governance module (A1-A4)
-- [agent-instructions/README.md](https://github.com/kannanokannan/ContextOps/blob/main/agent-instructions/README.md): AI-run self-assessment agent
-- [mappings/technical-layer/README.md](https://github.com/kannanokannan/ContextOps/blob/main/mappings/technical-layer/README.md): Technical-layer mappings (ACE, LangMem, MemGPT, RAG pipeline, Open Knowledge Format)
+- [FRAMEWORK.md](https://github.com/context-stack-org/ContextOps/blob/main/FRAMEWORK.md): Core framework specification, CIO-readable
+- [README.md](https://github.com/context-stack-org/ContextOps/blob/main/README.md): Project overview
+- [DOCUMENT_MAP.md](https://github.com/context-stack-org/ContextOps/blob/main/DOCUMENT_MAP.md): Navigation across all artifacts
+- [framework.yaml](https://github.com/context-stack-org/ContextOps/blob/main/framework.yaml): Machine-readable manifest
+- [agent-authority.md](https://github.com/context-stack-org/ContextOps/blob/main/agent-authority.md): Agent-authority governance module (A1-A4)
+- [agent-instructions/README.md](https://github.com/context-stack-org/ContextOps/blob/main/agent-instructions/README.md): AI-run self-assessment agent
+- [mappings/technical-layer/README.md](https://github.com/context-stack-org/ContextOps/blob/main/mappings/technical-layer/README.md): Technical-layer mappings (ACE, LangMem, MemGPT, RAG pipeline, Open Knowledge Format)
 
 ## Related projects
 
-- [context-stack](https://github.com/kannanokannan/context-stack): Canonical terminology, locked decisions, and family framing for the stack
-- [ContextBoundary](https://github.com/kannanokannan/ContextBoundary): Egress governance specification for AI data flows
-- [Sthala](https://github.com/kannanokannan/Sthala): Reference implementation for governed runtime placement
-- [Griha](https://github.com/kannanokannan/Griha): Reference implementation showing the stack principles composed into a working system
+- [context-stack](https://github.com/context-stack-org/context-stack): Canonical terminology, locked decisions, and family framing for the stack
+- [ContextBoundary](https://github.com/context-stack-org/ContextBoundary): Egress governance specification for AI data flows
+- [Sthala](https://github.com/context-stack-org/Sthala): Reference implementation for governed runtime placement
+- [Griha](https://github.com/context-stack-org/Griha): Reference implementation showing the stack principles composed into a working system
 
 ## How an agent self-bootstraps an org assessment
 

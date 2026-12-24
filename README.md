@@ -12,7 +12,7 @@ Modern AI systems let interpretation, decision-making, and execution share one t
 
 This project is part of the context-stack, which separates interpretation from authority: intelligence proposes, governance validates, execution authorizes. Intelligence can suggest anything. Authority stays deterministic.
 
-Full doctrine: https://github.com/kannanokannan/context-stack
+Full doctrine: https://github.com/context-stack-org/context-stack
 
 ---
 
@@ -121,10 +121,10 @@ Apache 2.0. Enterprises can use, modify, and build commercial offerings on top o
 
 ## Part of the Stack
 
-This project is part of the [context-stack](https://github.com/kannanokannan/context-stack), a family of open-source projects under [github.com/kannanokannan](https://github.com/kannanokannan).
+This project is part of the [context-stack](https://github.com/context-stack-org/context-stack), a family of open-source projects under [github.com/context-stack-org](https://github.com/context-stack-org).
 
-ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/kannanokannan/context-stack/blob/main/COMPOSITION.md).
+ContextOps and ContextBoundary are the specification layer. contextboundary-gw, Sthala and Griha are reference implementations that apply it. The composition is defined once, in [COMPOSITION.md](https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md).
 
 ContextOps is one of the two specifications. It governs organizational context: how an organisation governs the context its AI agents depend on.
 
-Canonical terminology and cross-project decisions live in [context-stack](https://github.com/kannanokannan/context-stack).
+Canonical terminology and cross-project decisions live in [context-stack](https://github.com/context-stack-org/context-stack).

@@ -17,7 +17,7 @@ instructions: |
   When asked, run the maturity self-assessment: ask 10 questions scored to Levels 1-5,
   run the Two-Cost-Line Diagnostic, and return a scored snapshot with recommended practices.
 
-  Full framework: https://github.com/kannanokannan/ContextOps
+  Full framework: https://github.com/context-stack-org/ContextOps
 capabilities:
   - name: maturity_assessment
     description: Run ContextOps maturity self-assessment

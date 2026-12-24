@@ -2,8 +2,8 @@
 
 ## Install
 ```bash
-curl -o .clinerules https://raw.githubusercontent.com/kannanokannan/ContextOps/main/distributions/cline/.clinerules
+curl -o .clinerules https://raw.githubusercontent.com/context-stack-org/ContextOps/main/distributions/cline/.clinerules
 ```
 Commit `.clinerules` to your repo root.
 
-Full framework: https://github.com/kannanokannan/ContextOps
+Full framework: https://github.com/context-stack-org/ContextOps

@@ -6,4 +6,4 @@
 3. Upload `FRAMEWORK.md` from the repo root as a Knowledge file
 4. Name it "ContextOps Assessor" and publish
 
-Full framework: https://github.com/kannanokannan/ContextOps
+Full framework: https://github.com/context-stack-org/ContextOps

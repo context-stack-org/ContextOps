@@ -6,4 +6,4 @@
 3. Upload `FRAMEWORK.md` from the repo root as context
 4. Save and share with your team
 
-Full framework: https://github.com/kannanokannan/ContextOps
+Full framework: https://github.com/context-stack-org/ContextOps

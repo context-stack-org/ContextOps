@@ -65,7 +65,7 @@ OKF says how to *write down* the answer to each of these. It does not answer any
 
 ## Status
 
-Early adopter. The spec is pre-1.0 (v0.3) with breaking changes allowed between minor versions, a Google-originated maintainer, and one named production consumer (Google Cloud Knowledge Catalog). The [Context Stack OKF bundle](https://github.com/kannanokannan/context-stack/tree/main/okf) uses this mapping.
+Early adopter. The spec is pre-1.0 (v0.3) with breaking changes allowed between minor versions, a Google-originated maintainer, and one named production consumer (Google Cloud Knowledge Catalog). The [Context Stack OKF bundle](https://github.com/context-stack-org/context-stack/tree/main/okf) uses this mapping.
 
 ---
 

@@ -27,6 +27,6 @@ Ten named practices:
 9. Context Conflict Resolution (Curate)
 10. Non-Deterministic Triage Protocol (Renew)
 
-Full framework: https://github.com/kannanokannan/ContextOps/blob/main/FRAMEWORK.md
+Full framework: https://github.com/context-stack-org/ContextOps/blob/main/FRAMEWORK.md
 
 When asked, run the ContextOps maturity self-assessment: ask 10 questions scored to Levels 1-5, run the Two-Cost-Line Diagnostic (3 questions), and return a scored snapshot with recommended starting practices.

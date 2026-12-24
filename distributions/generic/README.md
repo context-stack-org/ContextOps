@@ -7,4 +7,4 @@ Copy the contents of `system-prompt.md` and paste into the system prompt or cont
 
 Works with: Claude, ChatGPT, Gemini, Copilot, Mistral, LLaMA, or any instruction-following model.
 
-Full framework: https://github.com/kannanokannan/ContextOps
+Full framework: https://github.com/context-stack-org/ContextOps

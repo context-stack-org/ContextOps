@@ -21,4 +21,4 @@ Ten named practices:
 9. Context Conflict Resolution (Curate)
 10. Non-Deterministic Triage Protocol (Renew)
 
-Full framework: https://github.com/kannanokannan/ContextOps/blob/main/FRAMEWORK.md
+Full framework: https://github.com/context-stack-org/ContextOps/blob/main/FRAMEWORK.md

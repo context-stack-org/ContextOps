@@ -23,7 +23,7 @@ Ten named practices:
 9. Context Conflict Resolution (Curate) — name canonical source, define precedence order
 10. Non-Deterministic Triage Protocol (Renew) — classify variance, do not dismiss it
 
-Full framework: https://github.com/kannanokannan/ContextOps/blob/main/FRAMEWORK.md
+Full framework: https://github.com/context-stack-org/ContextOps/blob/main/FRAMEWORK.md
 
 ## When assisting with ContextOps work
 - Do not change the Spine, Triad, roles, or maturity level names
