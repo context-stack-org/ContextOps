@@ -8,7 +8,7 @@ ContextOps and ContextBoundary are the specification layer. contextboundary-gw, 
 
 The composition is defined once, in COMPOSITION.md: https://github.com/context-stack-org/context-stack/blob/main/COMPOSITION.md
 
-License: Apache 2.0. Status: v0.1 active.
+License: Apache 2.0. Current specification release: 1.0.0.
 
 ## Core
 
