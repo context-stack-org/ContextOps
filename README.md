@@ -1,5 +1,7 @@
 # ContextOps
 
+Current version: [1.0.0](RELEASES.md#100--2026-12-05), released 5 Dec 2026. Official home: https://github.com/context-stack-org. Latest versions of all parts: https://context-stack.org/llms.txt
+
 Enterprise AI agent pilots often fail to reach durable production when governance, scoping, ownership, and operating context are unclear. The failure mode is usually not the model alone. Organizations are deploying probabilistic systems without deterministic governance structures to contain them.
 
 ContextOps is the organizational context governance layer in the context-stack. It answers one question: how does an org govern the context its AI agents depend on? It is vendor-neutral, open-source, and built for enterprise practitioners — not individual prompt optimization.

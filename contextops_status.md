@@ -14,6 +14,8 @@ Released 1.0.0 (`RELEASES.md`): normative requirements in BCP 14, a core plus de
 
 ## Canonical artifacts
 
+The versions in this table are from the first release. The current specification release is in `RELEASES.md`.
+
 | Artifact | Location | Status |
 |----------|----------|--------|
 | Framework document | `FRAMEWORK.md` | ✅ Complete (v0.1) |

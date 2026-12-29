@@ -60,4 +60,4 @@ Early adopter pattern. Requires custom integration for enterprise pipelines and 
 
 ---
 
-*Part of ContextOps v0.1. Licensed under Apache 2.0.*
+*Part of ContextOps. Licensed under Apache 2.0.*

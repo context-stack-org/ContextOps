@@ -72,4 +72,4 @@ ContextOps is vendor-neutral and framework-neutral. The mappings exist to help p
 
 ---
 
-*Part of ContextOps v0.1. Licensed under Apache 2.0.*
+*Part of ContextOps. Licensed under Apache 2.0.*
