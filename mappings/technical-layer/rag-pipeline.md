@@ -68,4 +68,4 @@ Production-ready pattern when source ownership, retrieval scope, freshness, and 
 
 ---
 
-*Part of ContextOps v0.1. Licensed under Apache 2.0.*
+*Part of ContextOps. Licensed under Apache 2.0.*

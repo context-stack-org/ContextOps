@@ -57,4 +57,4 @@ Production-ready. Core part of the LangChain / LangGraph ecosystem with persiste
 
 ---
 
-*Part of ContextOps v0.1. Licensed under Apache 2.0.*
+*Part of ContextOps. Licensed under Apache 2.0.*

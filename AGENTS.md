@@ -85,3 +85,7 @@ Single-topic commits. Descriptive message with bullet breakdown.
 ---
 
 *ContextOps 1.0.0 · Apache 2.0*
+
+## Setup and checks
+
+No dependencies are needed for documentation edits. Use `git diff --check` before committing. This repository has no native test suite.

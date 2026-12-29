@@ -60,4 +60,4 @@ Early adopter pattern for stateful agent deployments. Evaluate fit against memor
 
 ---
 
-*Part of ContextOps v0.1. Licensed under Apache 2.0.*
+*Part of ContextOps. Licensed under Apache 2.0.*
